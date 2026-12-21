@@ -41,8 +41,9 @@ export function ProductCard({ product, index = 0 }: { product: Product; index?: 
   return (
     <Link to={`/products/${product.slug}`} data-cursor="VIEW" className="group block" aria-label={`View ${product.name}`}>
       <div className="relative overflow-hidden bg-champagne">
-        <img src={product.image} alt={product.name} loading={index > 0 ? 'lazy' : 'eager'} className="aspect-[4/5] w-full object-cover transition-all duration-700 ease-out group-hover:scale-[1.04] group-hover:opacity-0" />
-        <img src={product.alternateImage} alt="" aria-hidden="true" loading="lazy" className="absolute inset-0 aspect-[4/5] w-full object-cover opacity-0 transition-all duration-700 ease-out group-hover:scale-[1.04] group-hover:opacity-100" />
+        <img src={product.image} alt={product.name} loading={index > 0 ? 'lazy' : 'eager'} className="aspect-[4/5] w-full object-cover transition-all duration-700 ease-out group-hover:scale-[1.025] group-hover:opacity-0" />
+        <img src={product.alternateImage} alt="" aria-hidden="true" loading="lazy" className="absolute inset-0 aspect-[4/5] w-full object-cover opacity-0 transition-all duration-700 ease-out group-hover:scale-[1.025] group-hover:opacity-100" />
+        <span className="absolute bottom-4 left-4 flex items-center gap-2 text-[10px] uppercase tracking-widest2 text-ivory opacity-0 transition-opacity duration-500 group-hover:opacity-100"><span className="h-px w-6 bg-gold" />View piece</span>
         <span className="absolute right-4 top-4 flex h-10 w-10 items-center justify-center rounded-full bg-ivory/90 text-charcoal opacity-0 transition-opacity duration-500 group-hover:opacity-100"><ArrowUpRight size={17} strokeWidth={1.5} /></span>
       </div>
       <div className="mt-5 flex items-start justify-between gap-5">

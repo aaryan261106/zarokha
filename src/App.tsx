@@ -35,7 +35,7 @@ export default function App() {
         <CustomCursor />
         <ScrollManager />
         <Navbar />
-        <main>
+        <main className="overflow-hidden">
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/shop" element={<Shop />} />

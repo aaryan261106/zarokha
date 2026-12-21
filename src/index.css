@@ -4,17 +4,19 @@
 
 html { scroll-behavior: auto; }
 body { @apply bg-ivory text-charcoal font-sans antialiased; overflow-x: hidden; }
-::selection { background: #45151F; color: #F4EFE5; }
+::selection { background: #35151F; color: #F5F0E7; }
 
 @media (hover: hover) and (pointer: fine) {
   body.custom-cursor, body.custom-cursor a, body.custom-cursor button, body.custom-cursor [role='button'] { cursor: none; }
 }
 
 @layer components {
-  .container-x { @apply mx-auto w-full max-w-[1440px] px-6 md:px-10 lg:px-16; }
+  .container-x { @apply mx-auto w-full max-w-[1480px] px-6 md:px-10 lg:px-16; }
   .eyebrow { @apply text-[10px] uppercase tracking-widest2 text-muted font-medium; }
-  .btn-primary { @apply inline-flex items-center justify-center gap-2 bg-burgundy px-8 py-4 text-[11px] uppercase tracking-widest2 font-medium text-ivory transition-colors duration-300 hover:bg-burgundy-deep; }
+  .btn-primary { @apply inline-flex items-center justify-center gap-2 bg-burgundy px-8 py-4 text-[11px] uppercase tracking-widest2 font-medium text-ivory transition-colors duration-300 hover:bg-burgundy-soft; }
   .btn-outline { @apply inline-flex items-center justify-center gap-2 border border-charcoal/25 px-8 py-4 text-[11px] uppercase tracking-widest2 font-medium text-charcoal transition-all duration-300 hover:border-burgundy hover:bg-burgundy hover:text-ivory; }
+  .editorial-rule { @apply h-px w-full bg-charcoal/15; }
+  .section-frame { @apply mx-6 border-t border-charcoal/10 md:mx-10 lg:mx-16; }
 }
 
 @media (prefers-reduced-motion: reduce) {

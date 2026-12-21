@@ -19,7 +19,7 @@ export const products: Product[] = [
     category: 'Signature Collection',
     description: 'A distinctive expression of earthy elegance. Defined by a rich rust-brown tone and a refined silhouette, designed to bring character to everyday dressing.',
     image: '/images/rust-jacket.jpg',
-    alternateImage: 'https://images.pexels.com/photos/28497480/pexels-photo-28497480.jpeg?auto=compress&cs=tinysrgb&w=1600',
+    alternateImage: '/images/olive-jacket.jpg',
     colors: ['Rust brown'],
     sizes: [],
     price: null,
@@ -32,7 +32,7 @@ export const products: Product[] = [
     category: 'Outerwear',
     description: 'Understated by design. Its deep olive character brings a sense of quiet confidence to a versatile wardrobe.',
     image: '/images/olive-jacket.jpg',
-    alternateImage: 'https://images.pexels.com/photos/15234240/pexels-photo-15234240.jpeg?auto=compress&cs=tinysrgb&w=1600',
+    alternateImage: '/images/rust-jacket.jpg',
     colors: ['Deep olive'],
     sizes: [],
     price: null,
@@ -48,7 +48,7 @@ export function getProduct(slug: string): Product | undefined {
 export const collectionImages: Record<string, string> = {
   'Outerwear': '/images/olive-jacket.jpg',
   Jackets: '/images/rust-jacket.jpg',
-  'Everyday Essentials': 'https://images.pexels.com/photos/41379083/pexels-photo-41379083.jpeg?auto=compress&cs=tinysrgb&w=1600',
+  'Everyday Essentials': '/images/olive-jacket.jpg',
   'Signature Collection': '/images/rust-jacket.jpg',
 };
 

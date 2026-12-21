@@ -64,7 +64,7 @@ export default function CustomCursor() {
     <>
       <div
         ref={dotRef}
-        className="pointer-events-none fixed left-0 top-0 z-[200] h-1.5 w-1.5 rounded-full bg-ink mix-blend-difference invert"
+        className="pointer-events-none fixed left-0 top-0 z-[200] h-1.5 w-1.5 rounded-full bg-gold mix-blend-difference"
         aria-hidden="true"
       />
       <div
@@ -72,7 +72,7 @@ export default function CustomCursor() {
         aria-hidden="true"
         className={`pointer-events-none fixed left-0 top-0 z-[199] flex items-center justify-center rounded-full border transition-all duration-300 ease-out ${
           state.label
-            ? 'h-20 w-20 border-ivory/80 bg-ink/80 backdrop-blur-sm'
+            ? 'h-20 w-20 border-gold/80 bg-burgundy/80 backdrop-blur-sm'
             : state.hovered
               ? 'h-12 w-12 border-ink/60 bg-transparent'
               : 'h-8 w-8 border-ink/30 bg-transparent'

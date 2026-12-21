@@ -5,16 +5,16 @@ export default {
     extend: {
       colors: {
         burgundy: {
-          DEFAULT: '#45151F',
-          deep: '#321018',
-          soft: '#6A3039',
+          DEFAULT: '#35151F',
+          deep: '#35151F',
+          soft: '#642F38',
         },
-        gold: '#8B6B3F',
-        ivory: '#F4EFE5',
+        gold: '#B69A69',
+        ivory: '#F5F0E7',
         champagne: '#E8DDCC',
-        olive: '#77745F',
+        olive: '#77765C',
         brown: '#3C3028',
-        charcoal: '#252321',
+        charcoal: '#292522',
         muted: '#766F67',
       },
       fontFamily: {
